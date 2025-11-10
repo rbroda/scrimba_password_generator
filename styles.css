@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  background-color: #0a0908;
+  color: #f8f9fa;
+}
+
+.main-container {
+  margin: 40px;
+  margin-bottom: 50px;
+}
+
+h4 {
+  color: #adb5bd;
+  margin-bottom: 50px;
+}
+
+.highlight {
+  color: #8ac926;
+}
+
+#generate-btn {
+  background-color: #8ac926;
+  color: #f8f9fa;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 1.25rem;
+}
+
+.password-container {
+  display: flex;
+  justify-content: start;
+  margin: 40px;
+}
+
+.password-box {
+  width: 175px;
+  height: 30px;
+  margin-right: 30px;
+  background-color: #22333b;
+  border-radius: 4px;
+  color: #8ac926;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
